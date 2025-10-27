@@ -1,0 +1,268 @@
+/* Custom properties for theme */
+:root {
+    --primary-green: #4CAF50;
+    --secondary-green: #388E3C;
+    --background-light: #f4f4f9;
+    --text-dark: #333333;
+    --card-background-light: #ffffff;
+    --border-light: #dddddd;
+    --input-background-light: #eeeeee;
+}
+
+/* Dark mode styles */
+body.dark-mode {
+    --background-light: #121212;
+    --text-dark: #ffffff;
+    --card-background-light: #1e1e1e;
+    --border-light: #333333;
+    --input-background-light: #2c2c2c;
+    --primary-green: #66BB6A;
+    --secondary-green: #388E3C;
+}
+
+/* Global Styles */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: var(--background-light);
+    color: var(--text-dark);
+    margin: 0;
+    padding: 0;
+    transition: background-color 0.5s, color 0.5s;
+    line-height: 1.6;
+}
+
+.container {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+/* Header */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 20px;
+    background-color: var(--card-background-light);
+    border-bottom: 1px solid var(--border-light);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.logo {
+    font-weight: bold;
+    font-size: 1.2em;
+    color: var(--primary-green);
+}
+
+#theme-toggle {
+    cursor: pointer;
+    font-size: 1.5em;
+    padding: 5px;
+}
+
+/* Title and Subtitle */
+.title-section {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.title-section h1 {
+    font-size: 2.5em;
+    color: var(--primary-green);
+    margin: 0;
+}
+
+.title-section .subtitle {
+    color: #999;
+    font-size: 0.9em;
+    margin: 0 0 5px 0;
+}
+
+/* Detail Card (For main content) */
+.detail-card {
+    background-color: var(--card-background-light);
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+    margin-bottom: 20px;
+    border: 1px solid var(--border-light);
+    transition: background-color 0.5s, box-shadow 0.5s;
+}
+
+.detail-card h2 {
+    color: var(--secondary-green);
+    border-bottom: 2px solid var(--primary-green);
+    padding-bottom: 5px;
+    margin-top: 0;
+}
+
+.detail-card p {
+    text-align: justify;
+}
+
+.detail-card ul {
+    list-style-type: none;
+    padding: 0;
+}
+
+.detail-card ul li {
+    background: var(--input-background-light);
+    margin-bottom: 8px;
+    padding: 10px;
+    border-left: 5px solid var(--primary-green);
+    border-radius: 4px;
+}
+
+/* Card Image Styles (for detail card header) */
+.card-image-content {
+    height: 150px;
+    background-size: cover;
+    background-position: center;
+    border-radius: 8px;
+    margin-bottom: 20px;
+}
+
+/* Navigation Cards (Menu) */
+.card-navigation {
+    background-color: var(--card-background-light);
+    border-radius: 12px;
+    border: 1px solid var(--border-light);
+    margin-bottom: 15px;
+    padding: 15px;
+    display: grid;
+    grid-template-columns: 80px 1fr auto;
+    align-items: center;
+    gap: 15px;
+    cursor: pointer;
+    transition: background-color 0.3s, box-shadow 0.3s, transform 0.3s;
+}
+
+.card-navigation:hover {
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.1);
+    transform: translateY(-2px);
+}
+
+.card-image-placeholder {
+    width: 80px;
+    height: 60px;
+    background-color: var(--input-background-light);
+    background-size: cover;
+    background-position: center;
+    border-radius: 8px;
+}
+
+.card-title-center {
+    font-weight: 600;
+    color: var(--text-dark);
+}
+
+/* Buttons */
+.btn-green-full {
+    background-color: var(--primary-green);
+    color: white;
+    border: none;
+    padding: 8px 15px;
+    border-radius: 20px;
+    cursor: pointer;
+    font-weight: 600;
+    transition: background-color 0.3s;
+    white-space: nowrap; /* Prevents button text from wrapping */
+}
+
+.btn-green-full:hover {
+    background-color: var(--secondary-green);
+}
+
+.btn-green {
+    background-color: var(--primary-green);
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+    margin-top: 15px;
+    transition: background-color 0.3s;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.btn-green:hover {
+    background-color: var(--secondary-green);
+}
+
+.btn-back {
+    width: auto;
+    margin-top: 25px;
+    display: inline-block;
+    padding: 8px 15px;
+}
+
+/* Calculator Styles */
+.calculator-input {
+    margin-bottom: 15px;
+}
+
+.calculator-input label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: 600;
+}
+
+.calculator-input input[type="number"] {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid var(--border-light);
+    border-radius: 8px;
+    background-color: var(--input-background-light);
+    color: var(--text-dark);
+    box-sizing: border-box;
+    transition: border-color 0.3s;
+}
+
+.calculator-input input[type="number"]:focus {
+    border-color: var(--primary-green);
+    outline: none;
+}
+
+.calculator-output {
+    margin-top: 25px;
+    padding: 15px;
+    border: 1px dashed var(--primary-green);
+    border-radius: 8px;
+    background-color: var(--input-background-light);
+}
+
+.calculator-output h3 {
+    color: var(--primary-green);
+    margin-top: 0;
+}
+
+/* Scroll Animation */
+.fade-in {
+    opacity: 0;
+    transform: translateY(20px);
+    transition: opacity 0.8s cubic-bezier(0.25, 0.46, 0.45, 0.94), 
+                transform 0.8s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+}
+
+.fade-in.active {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+    .card-navigation {
+        grid-template-columns: 60px 1fr;
+    }
+    .card-navigation .btn-green-full {
+        grid-column: 1 / 3;
+    }
+    .card-image-placeholder {
+        width: 60px;
+        height: 45px;
+    }
+}

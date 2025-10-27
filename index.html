@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sistem PAO Sawit | Panen Angkut Olah</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <span class="logo">Bayu Aja</span>
+        <div>13.30 &nbsp; <span style="font-size:0.8em;">30</span></div>
+        <div id="theme-toggle" class="icon-moon">🌙</div>
+    </header>
+
+    <div class="container">
+
+        <div id="landing-page">
+            
+            <div class="title-section">
+                <p class="subtitle">Tahapan Produksi</p>
+                <h1>Sistem PAO</h1>
+            </div>
+
+            <div class="detail-card">
+                <div class="card-image-content" style="background-image: url('panen_olah.jpg');"></div>
+                <h2>Pengertian PAO (Panen, Angkut, Olah)</h2>
+                <p><strong>PAO</strong> merupakan singkatan dari Panen, Angkut, dan Olah, yaitu tiga tahapan penting dalam sistem produksi kelapa sawit.</p>
+                <p>Tujuan utama PAO adalah untuk memastikan buah sawit dipanen dalam kondisi matang optimal, diangkut dengan efisien, dan diolah secepat mungkin agar menghasilkan minyak dengan mutu tinggi serta kadar asam lemak bebas (FFA) rendah.</p>
+                <p>PAO menjadi indikator utama keberhasilan manajemen kebun sawit karena kesalahan pada salah satu tahap dapat menurunkan hasil dan kualitas CPO (Crude Palm Oil).</p>
+            </div>
+            
+            <h2 style="color: var(--primary-green); margin-top: 30px; text-align: center;" class="fade-in">Menu Detail PAO</h2> 
+
+            <div class="card-navigation fade-in" onclick="showPage('detail-kriteria')">
+                <div class="card-image-placeholder" style="background-image: url('buah_sawit.jpg');"></div>
+                <div class="card-title-center">Kriteria Panen</div>
+                <button class="btn-green-full">Lihat Selengkapnya ▶️</button>
+            </div>
+            
+            <div class="card-navigation fade-in" onclick="showPage('detail-bunga')">
+                <div class="card-image-placeholder" style="background-image: url('bunga_betina.jpg');"></div>
+                <div class="card-title-center">Perhitungan Bunga Jantan dan Betina</div>
+                <button class="btn-green-full">Lihat Selengkapnya ▶️</button>
+            </div>
+            
+            <div class="card-navigation fade-in" onclick="showPage('detail-kumbang')">
+                <div class="card-image-placeholder" style="background-image: url('kumbang_sawit.jpg');"></div>
+                <div class="card-title-center">Perhitungan Elaedobius camerunicus</div>
+                <button class="btn-green-full">Lihat Selengkapnya ▶️</button>
+            </div>
+            
+            <div class="card-navigation fade-in" onclick="showPage('detail-kavel')">
+                <div class="card-image-placeholder" style="background-image: url('kavel_panen.jpg');"></div>
+                <div class="card-title-center">Kavel Panen</div>
+                <button class="btn-green-full">Lihat Selengkapnya ▶️</button>
+            </div>
+            
+            <div class="card-navigation fade-in" onclick="showPage('detail-ancak')">
+                <div class="card-image-placeholder" style="background-image: url('ancak_panen.jpg');"></div>
+                <div class="card-title-center">Ancak Panen</div>
+                <button class="btn-green-full">Lihat Selengkapnya ▶️</button>
+            </div>
+            
+            <div class="card-navigation fade-in" onclick="showPage('detail-rotasi')">
+                <div class="card-image-placeholder" style="background-image: url('rotasi_panen.jpg');"></div>
+                <div class="card-title-center">Rotasi Panen</div>
+                <button class="btn-green-full">Lihat Selengkapnya ▶️</button>
+            </div>
+            
+            <div class="card-navigation fade-in" onclick="showPage('detail-taksasi')">
+                <div class="card-image-placeholder" style="background-image: url('kriteria_panen.jpg');"></div>
+                <div class="card-title-center">Taksasi Panen</div>
+                <button class="btn-green-full">Lihat Selengkapnya ▶️</button>
+            </div>
+
+            <div class="card-navigation fade-in" onclick="showPage('detail-perhitungan')">
+                <div class="card-image-placeholder" style="background-image: url('transportasi_panen.jpg');"></div>
+                <div class="card-title-center">Perhitungan Produksi, Kebutuhan Tenaga Kerja, Alat, dan Transportasi</div>
+                <button class="btn-green-full">Lihat Selengkapnya ▶️</button>
+            </div>
+
+            <div class="card-navigation fade-in" onclick="showPage('detail-panen')">
+                <div class="card-image-placeholder" style="background-image: url('panen_angkut.jpg');"></div>
+                <div class="card-title-center">Panen dan Angkut</div>
+                <button class="btn-green-full">Lihat Selengkapnya ▶️</button>
+            </div>
+
+            <div class="card-navigation fade-in" onclick="showPage('detail-olah')">
+                <div class="card-image-placeholder" style="background-image: url('pabrik_sawit.jpg');"></div>
+                <div class="card-title-center">Olah di PKS (Pabrik Kelapa Sawit)</div>
+                <button class="btn-green-full">Lihat Selengkapnya ▶️</button>
+            </div>
+            
+        </div>
+        
+        <div id="detail-kriteria" style="display: none;">
+            <div class="detail-card">
+                <div class="card-image-content" style="background-image: url('buah_sawit.jpg');"></div>
+                <h2>Kriteria Panen</h2>
+                <p>Kriteria panen menentukan waktu yang tepat untuk memanen buah agar hasil minyak maksimal.</p>
+                <h3 style="color: var(--primary-green);">Buah matang panen apabila:</h3>
+                <ul>
+                    <li>Brondolan alami jatuh 5–10 butir per tandan.</li>
+                    <li>Warna buah berubah dari hijau ke oranye kemerahan.</li>
+                    <li>Buah mudah lepas dari spikelet (tangkai kecil tandan).</li>
+                    <li>Tidak ada tanda-tanda busuk atau kering pada tandan.</li>
+                </ul>
+                <h3 style="color: var(--primary-green);">Tujuan kriteria panen:</h3>
+                <ul>
+                    <li>Mencegah panen buah mentah (rendemen minyak rendah).</li>
+                    <li>Mencegah panen buah lewat matang (FFA tinggi).</li>
+                    <li>Menjaga kualitas dan kuantitas hasil panen.</li>
+                </ul>
+                <button class="btn-green btn-back" onclick="showPage('landing-page')">← Kembali ke PAO</button>
+            </div>
+        </div>
+        <div id="detail-bunga" style="display: none;">
+            <div class="detail-card">
+                <div class="card-image-content" style="background-image: url('bunga_betina.jpg');"></div>
+                <h2>Perhitungan Bunga Jantan dan Betina</h2>
+                <p>Perhitungan bunga jantan dan betina pada tanaman kelapa sawit merupakan kegiatan penting untuk mengetahui potensi produksi buah di masa mendatang. Kelapa sawit merupakan tanaman monoceus, yaitu satu pohon memiliki dua jenis bunga, yakni bunga jantan dan bunga betina. Bunga jantan berfungsi menghasilkan serbuk sari atau polen sebagai alat penyerbuk, sedangkan bunga betina berfungsi menerima serbuk sari tersebut untuk membentuk tandan buah segar setelah proses penyerbukan berhasil. Keseimbangan antara jumlah bunga jantan dan betina sangat berpengaruh terhadap hasil produksi kelapa sawit, karena semakin banyak bunga betina yang terbentuk, semakin besar pula potensi terbentuknya buah.</p>
+                <p>Tujuan utama dari perhitungan bunga jantan dan betina adalah untuk mengetahui proporsi bunga produktif (betina) terhadap bunga jantan pada suatu blok tanaman. Hasil dari perhitungan ini digunakan untuk menilai tingkat potensi produksi tandan buah segar (TBS) serta sebagai indikator kesehatan dan kondisi fisiologis tanaman. Jika rasio bunga betina tinggi, maka peluang pembentukan buah juga tinggi. Sebaliknya, jika bunga jantan lebih dominan, hal tersebut menandakan tanaman mengalami stres atau kekurangan unsur hara yang menghambat pembentukan bunga betina.</p>
+                <p>Hasil perhitungan biasanya diinterpretasikan untuk mengetahui kondisi tanaman secara umum. Apabila rasio bunga betina berkisar antara 60–70%, maka kondisi tanaman dianggap normal dan produktif. Jika persentasenya di bawah 50%, hal ini menunjukkan penurunan potensi produksi yang dapat disebabkan oleh stres lingkungan, kekeringan, atau kekurangan nutrisi. Namun, jika bunga betina terlalu dominan, perlu diperhatikan juga populasi serangga penyerbuk seperti Elaedobius camerunicus, karena tanpa penyerbukan yang efektif, bunga betina tidak akan menghasilkan buah yang sempurna.</p>
+                <p>Rasio bunga jantan dan betina dapat dipengaruhi oleh beberapa faktor penting seperti umur tanaman, kondisi lingkungan, ketersediaan unsur hara, dan tingkat stres tanaman. Tanaman muda cenderung menghasilkan lebih banyak bunga jantan, sedangkan tanaman dewasa yang sehat dan mendapat nutrisi cukup akan menghasilkan lebih banyak bunga betina. Suhu yang tinggi, kekeringan, atau kondisi lingkungan ekstrem dapat meningkatkan pembentukan bunga jantan. Sebaliknya, pemberian pupuk yang seimbang terutama yang mengandung unsur nitrogen (N) dan boron (B) dapat membantu meningkatkan pembentukan bunga betina. Selain itu, stres akibat serangan hama, penyakit, atau pemangkasan berlebihan juga dapat mengganggu keseimbangan rasio bunga.</p>
+                <p>Data hasil perhitungan bunga jantan dan betina memiliki peran penting bagi manajemen kebun dalam pengambilan keputusan. Informasi tersebut dapat digunakan untuk menentukan strategi pemupukan, perawatan tanaman, dan evaluasi kondisi pertumbuhan di lapangan. Selain itu, data ini juga menjadi dasar dalam memperkirakan potensi hasil panen serta efektivitas proses penyerbukan alami. Dengan pemantauan yang dilakukan secara rutin dan akurat, produktivitas tanaman kelapa sawit dapat dipertahankan secara optimal dan berkelanjutan.</p>
+                
+                
+                <h3 style="color: var(--primary-green);">Kalkulator Rasio Bunga</h3>
+                <div class="calculator-input">
+                    <label for="bunga-betina">Jumlah Bunga Betina (Butir)</label>
+                    <input type="number" id="bunga-betina" value="150" placeholder="Masukkan jumlah bunga betina">
+                </div>
+                <div class="calculator-input">
+                    <label for="bunga-jantan">Jumlah Bunga Jantan (Butir)</label>
+                    <input type="number" id="bunga-jantan" value="50" placeholder="Masukkan jumlah bunga jantan">
+                </div>
+
+                <button class="btn-green" onclick="hitungRasioBunga()">Hitung Rasio</button>
+
+                <div class="calculator-output">
+                    <h3>Hasil Rasio:</h3>
+                    <p>Total Bunga: <strong id="output-total-bunga">0</strong> butir</p>
+                    <p>Rasio Bunga Betina: <strong id="output-rasio-bunga">0%</strong></p>
+                </div>
+                
+                <button class="btn-green btn-back" onclick="showPage('landing-page')">← Kembali ke PAO</button>
+            </div>
+        </div>
+        <div id="detail-kumbang" style="display: none;">
+            <div class="detail-card">
+                <div class="card-image-content" style="background-image: url('kumbang_sawit.jpg');"></div>
+                <h2>Perhitungan Elaedobius camerunicus</h2>
+                <p>Elaedobius camerunicus adalah kumbang penyerbuk alami yang sangat penting bagi proses reproduksi tanaman kelapa sawit. Serangga ini membantu memindahkan serbuk sari dari bunga jantan ke bunga betina, sehingga terjadi penyerbukan sempurna dan terbentuk buah yang normal. Populasi kumbang yang ideal di kebun sawit adalah lebih dari 15 ekor per spikelet bunga jantan. Jika populasinya menurun, penyerbukan akan berkurang, menyebabkan banyak bunga betina tidak berkembang menjadi buah, sehingga menurunkan produktivitas kebun. Oleh karena itu, kebun harus rutin memantau keberadaan kumbang penyerbuk dan menjaga kondisi lingkungan agar mendukung perkembangbiakannya, seperti menghindari penyemprotan pestisida berlebihan yang dapat membunuh serangga berguna ini.</p>
+                <button class="btn-green btn-back" onclick="showPage('landing-page')">← Kembali ke PAO</button>
+            </div>
+        </div>
+        <div id="detail-kavel" style="display: none;">
+            <div class="detail-card">
+                <div class="card-image-content" style="background-image: url('kavel_panen.jpg');"></div>
+                <h2>Kavel Panen</h2>
+                <p>Kavel panen merupakan pembagian wilayah kerja panen dalam satu blok kebun. Tujuannya agar kegiatan panen lebih terorganisir, mudah diawasi, dan dapat diukur kinerjanya. Setiap kavel memiliki luas tertentu, biasanya antara 10–25 hektar tergantung pada kondisi topografi dan jumlah tenaga kerja.</p>
+                <p>Pembagian kavel juga berfungsi untuk memastikan rotasi panen berjalan sesuai jadwal dan seluruh areal dapat dipanen secara merata. Dengan sistem kavel, mandor panen dapat lebih mudah mengontrol produktivitas setiap pemanen serta memastikan tidak ada buah yang tertinggal di lapangan.</p>
+                <button class="btn-green btn-back" onclick="showPage('landing-page')">← Kembali ke PAO</button>
+            </div>
+        </div>
+        <div id="detail-ancak" style="display: none;">
+            <div class="detail-card">
+                <div class="card-image-content" style="background-image: url('ancak_panen.jpg');"></div>
+                <h2>Ancak Panen</h2>
+                <p>Ancak panen adalah satuan terkecil dari wilayah kerja seorang pemanen yang menjadi tanggung jawabnya setiap hari. Luasannya sekitar 1,5–2 hektar dengan jumlah pohon yang bisa mencapai 150–200 pokok. Setiap ancak ditandai dengan patok atau pita warna agar tidak tumpang tindih dengan wilayah pemanen lain.</p>
+                <p>Dengan adanya pembagian ancak, efisiensi kerja meningkat karena setiap pemanen tahu batas tanggung jawabnya, sehingga hasil panen dapat dihitung secara akurat dan mudah diawasi oleh mandor.</p>
+                <button class="btn-green btn-back" onclick="showPage('landing-page')">← Kembali ke PAO</button>
+            </div>
+        </div>
+        <div id="detail-rotasi" style="display: none;">
+            <div class="detail-card">
+                <div class="card-image-content" style="background-image: url('rotasi_panen.jpg');"></div>
+                <h2>Rotasi Panen</h2>
+                <p>Rotasi panen adalah interval waktu antara panen pertama dengan panen berikutnya di blok yang sama. Rotasi ideal untuk kelapa sawit adalah 7–10 hari, tergantung pada tingkat kematangan buah dan kondisi kebun. Rotasi yang terlalu panjang menyebabkan banyak buah terlalu matang dan brondol di lapangan, sedangkan rotasi terlalu pendek menyebabkan sebagian besar buah belum matang.</p>
+                <p>Radwal rotasi yang baik menjaga kontinuitas pasokan TBS ke pabrik, memaksimalkan produksi, serta menghindari penurunan mutu akibat penundaan panen.</p>
+                <button class="btn-green btn-back" onclick="showPage('landing-page')">← Kembali ke PAO</button>
+            </div>
+        </div>
+        <div id="detail-taksasi" style="display: none;">
+            <div class="detail-card">
+                <div class="card-image-content" style="background-image: url('kriteria_panen.jpg');"></div>
+                <h2>Taksasi Panen</h2>
+                <p>Taksasi panen merupakan kegiatan memperkirakan jumlah produksi buah yang akan dipanen pada periode tertentu. Tujuan utamanya adalah untuk menyusun rencana kerja panen secara efisien. Hasil taksasi digunakan sebagai dasar penentuan kebutuhan tenaga kerja, alat panen, dan transportasi.</p>
+                <p>Kegiatan ini biasanya dilakukan oleh mandor taksasi dengan melihat kondisi tandan di pohon, jumlah bunga betina yang siap panen, serta data rotasi sebelumnya. Taksasi yang akurat membantu perusahaan merencanakan kegiatan panen dan logistik secara tepat agar tidak terjadi kelebihan atau kekurangan sumber daya.</p>
+                <button class="btn-green btn-back" onclick="showPage('landing-page')">← Kembali ke PAO</button>
+            </div>
+        </div>
+        <div id="detail-perhitungan" style="display: none;">
+            <div class="detail-card">
+                <div class="card-image-content" style="background-image: url('transportasi_panen.jpg');"></div>
+                <h2>Perhitungan Produksi, Kebutuhan Tenaga Kerja, Alat, dan Transportasi</h2>
+                <p>Perhitungan produksi dilakukan untuk mengetahui total hasil tandan buah segar (TBS) yang diperoleh. Data ini penting untuk evaluasi produktivitas kebun dan penilaian kinerja tenaga kerja. Satu orang pemanen biasanya mampu memanen 1,5–2 ton TBS per hari, tergantung kondisi topografi dan kerapatan tanaman. Berdasarkan target produksi, dilakukan perhitungan kebutuhan tenaga kerja agar kegiatan panen selesai tepat waktu.</p>
+                <p>Selain itu, diperlukan alat panen seperti egrek, dodos, karung brondolan, dan angkong, serta kendaraan pengangkut seperti traktor dan truk. Semua peralatan dan transportasi harus dalam kondisi baik agar proses panen berjalan lancar dan buah cepat sampai ke pabrik tanpa penurunan mutu.</p>
+                <button class="btn-green btn-back" onclick="showPage('landing-page')">← Kembali ke PAO</button>
+            </div>
+        </div>
+        <div id="detail-panen" style="display: none;">
+            <div class="detail-card">
+                <div class="card-image-content" style="background-image: url('panen_angkut.jpg');"></div>
+                <h2>Panen dan Angkut</h2>
+                <p>Kegiatan panen diawali dengan pemotongan tandan matang menggunakan egrek atau dodos, tergantung tinggi pohon. Brondolan yang jatuh dikumpulkan menggunakan karung dan dibawa ke Tempat Pengumpulan Hasil (TPH). Di TPH, buah ditimbang, dicatat, dan dimuat ke kendaraan angkut seperti traktor atau truk. Setiap pengiriman buah ke pabrik disertai Surat Pengantar Buah (SPB) untuk memastikan keaslian data produksi.</p>
+                <p>Proses angkut harus dilakukan secepat mungkin, idealnya tidak lebih dari 24 jam setelah panen, karena buah yang terlalu lama tertunda akan mengalami peningkatan kadar FFA yang menurunkan mutu CPO.</p>
+                <button class="btn-green btn-back" onclick="showPage('landing-page')">← Kembali ke PAO</button>
+            </div>
+        </div>
+        <div id="detail-olah" style="display: none;">
+            <div class="detail-card">
+               <div class="card-image-content" style="background-image: url('pabrik_sawit.jpg');"></div>
+                <h2>Olah di PKS (Pabrik Kelapa Sawit)</h2>
+                <p>Tahap pengolahan di pabrik dimulai dengan sterilisasi tandan menggunakan uap panas untuk menghentikan aktivitas enzim lipase dan memudahkan pemisahan buah dari tandan. Setelah itu dilakukan perontokan untuk memisahkan buah dari tandan kosong, kemudian pengepresan untuk mengeluarkan minyak kasar. Minyak hasil pengepresan disaring dan dimurnikan menjadi Crude Palm Oil (CPO).</p>
+                <p>Sisa biji (kernel) diproses lebih lanjut menjadi Palm Kernel Oil (PKO). Proses ini harus dilakukan segera setelah buah tiba di pabrik agar mutu minyak tetap tinggi dan kadar FFA rendah. Kedisiplinan waktu antara panen hingga pengolahan menjadi faktor kunci keberhasilan produksi minyak sawit berkualitas.</p>
+                <button class="btn-green btn-back" onclick="showPage('landing-page')">← Kembali ke PAO</button>
+            </div>
+        </div>
+    </div> 
+    
+    <script src="script.js"></script>
+</body>
+</html>
